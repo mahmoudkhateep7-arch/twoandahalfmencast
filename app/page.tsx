@@ -33,14 +33,14 @@ export default function Input() {
           exit={{ transition: { duration: 3, ease: 'linear' }, x: '-100vw', }}
           initial={{ x: '100vw' }} animate={{ x: 0, transition: { duration: 3, ease: 'linear' } }}
           className={`bg-gray-700 cursor-pointer rounded-2xl box
-            flex justify-center flex-col relative min-h-100 w-170 p-4`}>
+            flex justify-center flex-col max-[750px]:w-100 max-[440px]:w-80 relative min-h-100 w-170 p-4`}>
           <div className={`absolute left-1/2 p-1 bg-gray-700 -translate-x-1/2 top-0 -translate-y-1/2 rounded-full overflow-hidden `}><Image alt={'image '} width={300} height={300}
             className={`w-30 object-cover h-auto rounded-full`}
             src={array[activeIndex].imgUrl} />
           </div>
 
-          <p>{array[activeIndex].about}</p>
-          <h3 className={`text-3xl relative  top-4 text-sky-600 font-black `}>{array[activeIndex].nameOfTheAuthor}</h3>
+          <p className={`max-[500px]:text-sm`}>{array[activeIndex].about}</p>
+          <h3 className={`text-3xl relative max-[500px]:text-2xl top-4 text-sky-600 font-black `}>{array[activeIndex].nameOfTheAuthor}</h3>
         </motion.div>
       </AnimatePresence>
     </motion.section>
